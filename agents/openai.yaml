@@ -1,0 +1,4 @@
+interface:
+  display_name: "果壳篮球剪辑 · 社区版"
+  short_description: "逐球复核比赛录像，按得分球员导出原声集锦与带慢动作回放的十佳球"
+  default_prompt: "用 $guoke-basketball-edit 分析本次篮球录像，制作全部有效进球集锦与十佳球。"

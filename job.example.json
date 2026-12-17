@@ -1,0 +1,9 @@
+{
+  "sources": ["game.mp4"],
+  "output": "output",
+  "events": [
+    {"src": 0, "t": 6.8, "player": "A", "rank": 1, "cn": "突破反篮", "en": "REVERSE FINISH", "focus": [0.50, 0.42, 1.15]},
+    {"src": 0, "t": 18.2, "player": "B", "rank": 2, "cn": "急停跳投", "en": "PULL-UP", "three": false},
+    {"src": 0, "t": 27.0, "player": "A"}
+  ]
+}

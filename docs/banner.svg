@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 218" role="img" aria-label="Guoke Basketball Edit">
+<rect width="1080" height="218" rx="18" fill="#061632"/>
+<g fill="none" stroke="#16458e" stroke-width="2"><circle cx="925" cy="109" r="165"/><circle cx="925" cy="109" r="130"/></g>
+<path fill="#f42b43" d="M52 44h105l-6 9H46z"/>
+<text x="45" y="120" font-family="Arial,sans-serif" font-size="60" font-style="italic" font-weight="900" fill="white">GUOKE BASKETBALL</text>
+<text x="49" y="169" font-family="Arial,sans-serif" font-size="18" letter-spacing="4" fill="#85edff">HIGHLIGHTS  /  TOP 10  /  REPLAY</text>
+<g transform="translate(925,109) rotate(-25)" stroke="#061632" stroke-width="6"><circle r="86" fill="#fc8734"/><path d="M-86 0H86M0 -86V86M-62 -59Q20 0 -62 59M62 -59Q-20 0 62 59" fill="none"/></g></svg>
